@@ -1,76 +1,33 @@
-<h1 align="center">¡Hola! Soy Alan Cruz</h1>
+# Hi, I'm Alan Cruz 👋
 
-<p align="center">
-  Desarrollador con orientación a <strong>backend (Java/Spring) e inteligencia artificial</strong>.<br>
-  Apasionado por crear soluciones Backend que conecten la <strong>tecnología y la automatización</strong>.
-</p>
+**Java Backend Developer & Quality/Performance Engineer @ EPAM Systems** | **Systems Engineering Student (UTN)** — Córdoba, Argentina
 
----
-
-### Sobre Mí
-Soy un desarrollador en crecimiento con experiencia en **Java, Spring Boot, React, TypeScript y Python**. 
-Disfruto diseñar sistemas completos: desde la arquitectura del backend y la lógica de negocio hasta la creación de interfaces de usuario interactivas y con una cuidada estética. 
-Me motiva aprender constantemente, optimizar código y explorar cómo la inteligencia artificial puede integrarse en proyectos cotidianos.
+I focus on building reliable, high-impact **backend and mission-critical systems** where concurrency, performance, data integrity, and security matter. Currently working on core banking platforms (**Bantotal** — Banco de Córdoba via EPAM) while expanding my backend engineering portfolio in **Java & Spring Boot**.
 
 ---
 
-### 🚀 Mi Proyecto Destacado: ReChords
-
-**ReChords** es mi proyecto principal, una aplicación full-stack diseñada para músicos que permite gestionar una biblioteca personal de canciones con un sistema innovador de posicionamiento de acordes.
-
-<div align="center">
-  <a href="https://github.com/alanc-sys/rechords">
-  </a>
-</div>
-<br>
-
-* **Backend:** Una robusta API REST con **Java, Spring Boot y Spring Security**.
-* **Frontend:** Una SPA interactiva con **React, TypeScript, Vite y Tailwind CSS**.
-
-➡️ **[Explora el repositorio de ReChords-Backend para ver el código completo y la documentación.](https://github.com/alanc-sys/rechords)**
+### What I Work On
+- **Backend Engineering (Java):** Modular architectures with Java 21, Spring Boot 3, Spring Modulith, Spring Security (JWT), PostgreSQL, Flyway, ArchUnit, and Testcontainers.
+- **Performance Engineering & Observability:** Designing load, stress, and concurrency workloads (migrating JMeter suites to **k6**), tracking **TPS, VUs, and p90/p95/p99 latency** with **InfluxDB & Grafana**.
+- **Core Banking Automation & Integrations:** REST & SOAP API, web, and mobile automation (**Python, Playwright, Selenium, Appium, Behave**) and legacy framework modernization.
 
 ---
 
-### Tecnologías y Herramientas
-
-#### Lenguajes y Frameworks
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-#### Herramientas y Entorno
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+### Featured Projects
+- **[Presty Backend](https://github.com/alanc-sys/presty)** *(Active Development)* — Modular monolith for a personal lending platform built with **Java 21, Spring Boot 3.4, Spring Modulith, PostgreSQL 16, Flyway, ArchUnit, and Testcontainers**. Designed with financial-grade modeling (`NUMERIC(18,4)` precision, append-only ledger, SHA-256 idempotency keys, RFC 7807 error handling) and CI-enforced architectural boundaries.
+- **[ReChords](https://github.com/alanc-sys/ReChords)** & **[ReChords Frontend](https://github.com/alanc-sys/rechords-frontend)** — Full-stack web platform for managing songs and chord sheets (**Java, Spring Boot, Spring Security** + **React, TypeScript, Vite, Tailwind CSS**).
+- **[Automation_Framework](https://github.com/alanc-sys/Automation_Framework)** — Java-based test automation framework architecture.
 
 ---
 
-### Estadísticas de GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alanc-sys&show_icons=true&theme=radical" alt="Estadísticas de Alan Cruz" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alanc-sys&layout=compact&theme=radical" alt="Lenguajes más usados" height="165">
-</p>
-
----
-
-### Filosofía Personal
-> “No busco solo que funcione: busco entender cómo y por qué funciona.” 
-> — Curioso por naturaleza, autodidacta por convicción.
+### Tech Stack
+- **Backend & Data:** Java 21 · Spring Boot 3 · Spring Modulith · Spring Security · PostgreSQL · MySQL · PL/SQL · Flyway · REST & SOAP APIs
+- **Performance & Observability:** k6 · JMeter · InfluxDB · Grafana
+- **Testing & Automation:** JUnit 5 · Testcontainers · ArchUnit · Python · Playwright · Selenium · Appium · Behave
+- **Tools & Cloud:** Git · GitHub Actions · Docker · Microsoft Azure
 
 ---
 
-### Contacto
-📧 **Email:** [alancruz.sys@gmail.com](mailto:alancruz.sys@gmail.com) 
-💼 **LinkedIn:** [linkedin.com/in/alancruz-sys](https://www.linkedin.com/in/alancruz-sys)
-
----
-
-<p align="center">
-  <i>“Construyendo tecnología que suena bien — literalmente.”</i>
-</p>
+### Connect
+- **LinkedIn:** [linkedin.com/in/alancruz-sys](https://www.linkedin.com/in/alancruz-sys)
+- **Email:** alancruz.sys@gmail.com
