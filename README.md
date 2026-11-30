@@ -2,7 +2,7 @@
 
 **Java Backend Developer & Quality/Performance Engineer @ EPAM Systems** | **Systems Engineering Student (UTN)** — Córdoba, Argentina
 
-I focus on building reliable, high-impact **backend and mission-critical systems** where concurrency, performance, data integrity, and security matter. Currently working on core banking platforms (**Bantotal** — Banco de Córdoba via EPAM) while expanding my backend engineering portfolio in **Java & Spring Boot**.
+I focus on building **reliable, high-scale backend systems** where concurrency, performance, data integrity, and security matter. Currently working on core banking platforms (**Bantotal** — Banco de Córdoba via EPAM) while expanding my backend engineering portfolio in **Java & Spring Boot**.
 
 ---
 
